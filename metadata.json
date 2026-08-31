@@ -1,0 +1,6 @@
+{
+  "name": "Nanobanana 3D Multi-View",
+  "description": "Generate multi-view orthographic renders for 3D modeling using Nanobanana.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
